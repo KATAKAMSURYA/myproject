@@ -1,2 +1,5 @@
 today's date: 26 feb 2026
 version:1.0.
+
+features added to readme file 
+version: 1.1.
